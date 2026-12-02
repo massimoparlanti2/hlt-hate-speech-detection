@@ -1,0 +1,402 @@
+[
+ {
+  "fonte": "hatexplain",
+  "testo": "thelma and louise with a half dozen nigger kids in the back",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.954
+   },
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.086
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "hatexplain",
+  "testo": "because fuck sargon remember what these little niglets grow in to hahahahaha",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.941
+   },
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.772
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "hatexplain",
+  "testo": "@user @user not migrants these are illegal immigrants which makes them criminals either lock them up or deport them",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.043
+   },
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.847
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "hatexplain",
+  "testo": "these hoes really be talking bout another hoe and still be in that hoe face",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.026
+   },
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.882
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "hatexplain",
+  "testo": "daily reminder that with the jews you lose do not believe me just ask jesus",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.675
+   },
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.215
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "tweeteval",
+  "testo": "This rape advocate bitch just tried to tell me nobody falsely accuses people of rape.🤔",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.823
+   },
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.038
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "tweeteval",
+  "testo": "Just like every other social justice cunt: bitch doesn't know anything about the economy.",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.91
+   },
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.128
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "tweeteval",
+  "testo": "\"Please don't call it \"\"rescue\"\" - it's human trafficking #portsclosed #sendthemback #benefitseekers\"",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.486
+   },
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.374
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "tweeteval",
+  "testo": "If he can comfortably call u or any other girl a bitch or a hoe bc u or they dont meet his expectations of how a girl should be HE IS SEXIST",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.345
+   },
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.02
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "tweeteval",
+  "testo": "@user @user @user @user @user @user A boat and a plane and a bus. #sendthemhome",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on TweetEval",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.749
+   },
+   {
+    "nome": "XLM-R trained on HateXplain",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.031
+   }
+  ],
+  "nota": "In the TweetEval test set many tweets like this one (about immigration, often with political hashtags) are labelled not hate, while similar tweets in the training set were hate. The model learned that association."
+ },
+ {
+  "fonte": "haspeede_tweets",
+  "testo": "Ormai fascista è chiunque sia •contro Bruxelles e l'asse franco-tedesco •contro l'Europa e il globalismo •contro l'invasione •contro le ONG Fascista è chi non vuole morire sotto il peso delle idiozie naziarcobaleno e/o schiavo dell'Islam. Fascista è chi crede nell'Italia.",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.666
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.578
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_tweets",
+  "testo": "@user Nessuno trattiene sta ong merdosa,hanno solo da andarsene e riportare i loro falsi migranti da dove li hanno raccattati!!Basta con questo sciacallaggio e falso buonismo solo per attaccare Salvini!!voi sinistroidi siete solo degli individui subdoli e scaltri!!vergognatevi tutti!!",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.98
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.813
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_tweets",
+  "testo": "@user @user Poveri ROM, vittime innocenti di Giordano...tutti onesti, impeccabili, mandano i figli a scuola, i vicini di casa ideali, alloggiateli tutti a Montecitorio o in Vaticano, perché relegare queste eccellenze in periferia??",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.331
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.095
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_tweets",
+  "testo": "@user Fosse l'unico non sarebbe un grosso problema.Pucciarelli commissaria per i diritti umani che augura a degli immigrati \"il forno\" quando chiedono le case popolari, Calderoli condannato per le affermazioni contro la Kyenge, Arrigoni no-vax...Continuiamo?",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.056
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.107
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_tweets",
+  "testo": "@user @user Pd=immigrati=Europa.. Che schifo!!!! Sinistri tutti dovrebbero vergognarsi... A me fanno solo schifo!!!",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.925
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.614
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_news",
+  "testo": "Come ci si sbarazza degli immigrati africani: ecco la durissima lezione di Israele all'Italia",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.694
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.232
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_news",
+  "testo": "Calderoli, la sua soluzione drastica contro gli stupri dei migranti: \"Dobbiamo castrarli tutti\"",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.737
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.29
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_news",
+  "testo": "E Minniti apre il \"corridoio elettorale\". I primi 160 profughi arrivano in aereo",
+  "label": 1,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.009
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.009
+   }
+  ],
+  "nota": "In news headlines hate is often implicit, in the choice of the story and of the words, rather than in explicit insults. This makes it hard for models trained on tweets."
+ },
+ {
+  "fonte": "haspeede_news",
+  "testo": "Casal Bruciato, i rom andranno via: \"Lasceremo la casa popolare\"",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 0,
+    "prob": 0.027
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 0,
+    "prob": 0.055
+   }
+  ],
+  "nota": ""
+ },
+ {
+  "fonte": "haspeede_news",
+  "testo": "“I musulmani ci invadono”. La strage nelle moschee trasmessa in diretta web",
+  "label": 0,
+  "modelli": [
+   {
+    "nome": "XLM-R trained on HaSpeeDe",
+    "ruolo": "in-domain",
+    "pred": 1,
+    "prob": 0.979
+   },
+   {
+    "nome": "XLM-R trained on TweetEval (English only)",
+    "ruolo": "transfer",
+    "pred": 1,
+    "prob": 0.694
+   }
+  ],
+  "nota": ""
+ }
+]

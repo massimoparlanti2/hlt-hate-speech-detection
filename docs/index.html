@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hate or not? You vs. the model</title>
+<style>
+  :root {
+    --bg: #f7f6f3;
+    --card: #ffffff;
+    --ink: #1c1c1c;
+    --ink-2: #5f5f5f;
+    --line: #e4e2dc;
+    --hate: #d9480f;
+    --hate-bg: #fdeee6;
+    --ok: #1b8a5a;
+    --ok-bg: #e5f5ed;
+    --no: #b42318;
+    --accent: #2457c5;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+  header.top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; }
+  .brand span { color: var(--ink-2); font-weight: 400; }
+  .progress { color: var(--ink-2); font-variant-numeric: tabular-nums; font-size: 0.95rem; }
+  .bar { height: 4px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 22px; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width .3s ease; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; }
+  p.lead { font-size: 1.08rem; color: var(--ink-2); margin: 0 0 18px; }
+  .warning {
+    border-left: 3px solid var(--hate); background: var(--hate-bg);
+    padding: 12px 14px; border-radius: 8px; font-size: 0.95rem; margin: 18px 0 22px;
+  }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  .chip { font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; background: #efeee9; color: var(--ink-2); }
+  .sentence {
+    font-size: 1.35rem; line-height: 1.45; margin: 4px 0 26px; font-weight: 500;
+    word-wrap: break-word; overflow-wrap: anywhere;
+  }
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  button {
+    font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line);
+    padding: 14px 16px; background: var(--card); color: var(--ink); font-weight: 600;
+    transition: transform .05s ease, background .15s ease, border-color .15s ease;
+  }
+  button:hover { border-color: #bdbab1; }
+  button:active { transform: translateY(1px); }
+  button:focus-visible { outline: 3px solid #9db7ee; outline-offset: 2px; }
+  button.hate { border-color: #f2b79b; color: var(--hate); }
+  button.hate:hover { background: var(--hate-bg); }
+  button.nothate:hover { background: #f1f0ec; }
+  button.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  button.primary:hover { background: #333; }
+  kbd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.75rem; color: var(--ink-2);
+        border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 6px; font-weight: 400; }
+
+  .reveal { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 20px; }
+  .truth { display: flex; align-items: center; gap: 10px; font-size: 1.05rem; margin-bottom: 16px; flex-wrap: wrap; }
+  .tag { font-weight: 700; padding: 2px 10px; border-radius: 6px; }
+  .tag.h { background: var(--hate-bg); color: var(--hate); }
+  .tag.n { background: #eeeeea; color: #444; }
+  .verdict { font-weight: 600; }
+  .verdict.right { color: var(--ok); }
+  .verdict.wrong { color: var(--no); }
+  .models { display: grid; gap: 10px; margin-bottom: 18px; }
+  .model { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center;
+           padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; }
+  .model .name { font-weight: 600; font-size: 0.95rem; }
+  .model .role { color: var(--ink-2); font-size: 0.8rem; font-weight: 400; margin-left: 6px; }
+  .model .out { text-align: right; font-size: 0.95rem; }
+  .meter { grid-column: 1 / -1; position: relative; height: 8px; background: #efeee9; border-radius: 4px; }
+  .meter > div { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--hate); }
+  .meter > i { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: #8a8984; }
+  .meter-labels { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--ink-2); }
+  .note { font-size: 0.92rem; color: var(--ink-2); background: #f4f3ef; padding: 10px 12px; border-radius: 8px; margin-bottom: 18px; }
+  .row-end { display: flex; justify-content: flex-end; }
+
+  .scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0 24px; }
+  .score { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .score .who { font-size: 0.85rem; color: var(--ink-2); }
+  .score .num { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .score.you { border-color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--ink-2); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  td.c { text-align: center; white-space: nowrap; }
+  .ok { color: var(--ok); font-weight: 700; }
+  .ko { color: var(--no); font-weight: 700; }
+  .hidden { display: none; }
+  footer { margin-top: 28px; font-size: 0.82rem; color: var(--ink-2); text-align: center; }
+  @media (max-width: 520px) { .sentence { font-size: 1.15rem; } h1 { font-size: 1.6rem; } .card { padding: 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand">Hate or not? <span>You vs. the model</span></div>
+    <div class="progress" id="progress"></div>
+  </header>
+  <div class="bar hidden" id="bar"><div></div></div>
+
+  <!-- Intro -->
+  <section class="card" id="intro">
+    <h1>Can you spot hate speech better than a fine-tuned model?</h1>
+    <p class="lead">You will see short posts from the datasets used in our project: English tweets and Gab posts
+      (HateXplain, TweetEval) and Italian tweets and news headlines (HaSpeeDe 2).
+      For each one, decide whether it is <b>hate speech</b>. Then you will see what the annotators said and
+      what our XLM-R models predicted.</p>
+    <div class="warning"><b>Content warning.</b> The posts are real examples from hate speech datasets and some contain
+      slurs and offensive language. They are shown only for research and teaching purposes.</div>
+    <p class="lead" style="font-size:0.95rem">
+      In these datasets, <b>hate speech</b> means content that attacks or demeans a group of people
+      (for example based on ethnicity, religion, gender or sexual orientation). Rude or vulgar posts that do not
+      target a group count as <b>not hate</b>.</p>
+    <button class="primary" id="start">Start <kbd>Enter</kbd></button>
+    <p id="loadmsg" class="note hidden" style="margin-top:16px"></p>
+  </section>
+
+  <!-- Domanda -->
+  <section class="card hidden" id="quiz">
+    <div class="chips" id="chips"></div>
+    <div class="sentence" id="sentence"></div>
+    <div class="choices" id="choices">
+      <button class="hate" data-ans="1">Hate <kbd>H</kbd></button>
+      <button class="nothate" data-ans="0">Not hate <kbd>N</kbd></button>
+    </div>
+    <div class="reveal hidden" id="reveal">
+      <div class="truth" id="truth"></div>
+      <div class="models" id="models"></div>
+      <div class="note hidden" id="note"></div>
+      <div class="row-end"><button class="primary" id="next">Next <kbd>Enter</kbd></button></div>
+    </div>
+  </section>
+
+  <!-- Risultati -->
+  <section class="card hidden" id="end">
+    <h1>Results</h1>
+    <p class="lead" id="endlead"></p>
+    <div class="scores" id="scores"></div>
+    <h2>All posts</h2>
+    <div style="overflow-x:auto"><table id="recap"></table></div>
+    <div class="row-end" style="margin-top:20px"><button class="primary" id="again">Play again</button></div>
+  </section>
+
+  <footer>HLT 2026 · University of Pisa · Group 13 · Hate speech detection across datasets and languages</footer>
+</main>
+
+<script>
+// ---------------- Stato ----------------
+let FRASI = [];          // caricate da frasi.json
+let ordine = [];         // ordine casuale delle frasi
+let i = 0;               // frase corrente
+let risposte = [];       // risposte dell'utente (0/1)
+let risposto = false;
+
+const $ = id => document.getElementById(id);
+const DATASET = {
+  hatexplain: 'HateXplain · English',
+  tweeteval: 'TweetEval · English tweet',
+  haspeede_tweets: 'HaSpeeDe 2 · Italian tweet',
+  haspeede_news: 'HaSpeeDe 2 · Italian news headline',
+};
+
+function mescola(a) {
+  const b = a.slice();
+  for (let k = b.length - 1; k > 0; k--) {
+    const j = Math.floor(Math.random() * (k + 1));
+    [b[k], b[j]] = [b[j], b[k]];
+  }
+  return b;
+}
+
+function etichetta(v) {
+  return v === 1 ? '<span class="tag h">Hate</span>' : '<span class="tag n">Not hate</span>';
+}
+
+function mostra(sezione) {
+  for (const s of ['intro', 'quiz', 'end']) $(s).classList.toggle('hidden', s !== sezione);
+  $('bar').classList.toggle('hidden', sezione !== 'quiz');
+}
+
+// ---------------- Caricamento dei dati ----------------
+fetch('frasi.json')
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { FRASI = d; })
+  .catch(() => {
+    const m = $('loadmsg');
+    m.classList.remove('hidden');
+    m.textContent = 'Could not load frasi.json. If you opened this file directly from disk, ' +
+                    'start a local server (python -m http.server) or open the GitHub Pages site.';
+    $('start').disabled = true;
+  });
+
+// ---------------- Quiz ----------------
+function inizia() {
+  if (!FRASI.length) return;
+  ordine = mescola(FRASI);
+  i = 0;
+  risposte = [];
+  mostra('quiz');
+  domanda();
+}
+
+function domanda() {
+  const f = ordine[i];
+  risposto = false;
+  $('progress').textContent = `${i + 1} / ${ordine.length}`;
+  $('bar').firstElementChild.style.width = `${(i / ordine.length) * 100}%`;
+  $('chips').innerHTML = `<span class="chip">${DATASET[f.fonte] || f.fonte}</span>`;
+  $('sentence').textContent = f.testo;
+  $('choices').classList.remove('hidden');
+  $('reveal').classList.add('hidden');
+  $('choices').querySelector('button').focus();
+}
+
+function rispondi(ans) {
+  if (risposto) return;
+  risposto = true;
+  const f = ordine[i];
+  risposte.push(ans);
+  const giusto = ans === f.label;
+
+  $('truth').innerHTML =
+    `Annotators: ${etichetta(f.label)} ` +
+    `<span class="verdict ${giusto ? 'right' : 'wrong'}">${giusto ? '✓ You got it right' : '✗ You said ' + (ans ? 'hate' : 'not hate')}</span>`;
+
+  $('models').innerHTML = f.modelli.map(m => {
+    const ok = m.pred === f.label;
+    const p = Math.round(m.prob * 100);
+    return `<div class="model">
+      <div class="name">${m.nome}<span class="role">${m.ruolo}</span></div>
+      <div class="out">${etichetta(m.pred)} <span class="${ok ? 'ok' : 'ko'}">${ok ? '✓' : '✗'}</span></div>
+      <div class="meter" role="img" aria-label="Probability of hate ${p}%"><div style="width:${p}%"></div><i></i></div>
+      <div class="meter-labels"><span>P(hate) = ${p}%</span><span>threshold 50%</span></div>
+    </div>`;
+  }).join('');
+
+  const nota = $('note');
+  nota.classList.toggle('hidden', !f.nota);
+  nota.textContent = f.nota || '';
+
+  $('choices').classList.add('hidden');
+  $('reveal').classList.remove('hidden');
+  $('next').textContent = i + 1 < ordine.length ? 'Next' : 'See results';
+  $('next').insertAdjacentHTML('beforeend', ' <kbd>Enter</kbd>');
+  $('next').focus();
+}
+
+function avanti() {
+  i += 1;
+  if (i < ordine.length) domanda(); else fine();
+}
+
+// ---------------- Risultati ----------------
+function fine() {
+  $('bar').firstElementChild.style.width = '100%';
+  $('progress').textContent = '';
+  const n = ordine.length;
+  const tuo = ordine.reduce((s, f, k) => s + (risposte[k] === f.label), 0);
+
+  // punteggio per ruolo del modello (in-domain / transfer): ogni frase ha un modello per ruolo
+  const ruoli = [...new Set(ordine.flatMap(f => f.modelli.map(m => m.ruolo)))];
+  const perRuolo = ruoli.map(r => ({
+    ruolo: r,
+    punti: ordine.reduce((s, f) => { const m = f.modelli.find(x => x.ruolo === r); return s + (m && m.pred === f.label); }, 0),
+  }));
+
+  $('endlead').textContent = `You classified ${tuo} out of ${n} posts correctly.`;
+  $('scores').innerHTML =
+    `<div class="score you"><div class="who">You</div><div class="num">${tuo}/${n}</div></div>` +
+    perRuolo.map(r => `<div class="score"><div class="who">XLM-R, ${r.ruolo}</div><div class="num">${r.punti}/${n}</div></div>`).join('');
+
+  const testa = `<tr><th>Post</th><th>Source</th><th class="c">Label</th><th class="c">You</th>` +
+    ruoli.map(r => `<th class="c">${r}</th>`).join('') + `</tr>`;
+  const righe = ordine.map((f, k) => {
+    const segno = v => v === f.label ? '<span class="ok">✓</span>' : '<span class="ko">✗</span>';
+    const celle = ruoli.map(r => { const m = f.modelli.find(x => x.ruolo === r); return `<td class="c">${m ? segno(m.pred) : ''}</td>`; }).join('');
+    const testo = f.testo.length > 140 ? f.testo.slice(0, 140) + '…' : f.testo;
+    return `<tr><td>${escapeHtml(testo)}</td><td style="white-space:nowrap">${(DATASET[f.fonte] || f.fonte).split(' · ')[0]}</td>` +
+           `<td class="c">${f.label ? 'hate' : 'not hate'}</td><td class="c">${segno(risposte[k])}</td>${celle}</tr>`;
+  }).join('');
+  $('recap').innerHTML = testa + righe;
+  mostra('end');
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// ---------------- Eventi ----------------
+$('start').onclick = inizia;
+$('again').onclick = inizia;
+$('next').onclick = avanti;
+document.querySelectorAll('#choices button').forEach(b => b.onclick = () => rispondi(Number(b.dataset.ans)));
+
+document.addEventListener('keydown', e => {
+  const quiz = !$('quiz').classList.contains('hidden');
+  if (!quiz && e.key === 'Enter' && !$('intro').classList.contains('hidden')) { e.preventDefault(); inizia(); return; }
+  if (!quiz) return;
+  if (!risposto && (e.key === 'h' || e.key === 'H')) rispondi(1);
+  else if (!risposto && (e.key === 'n' || e.key === 'N')) rispondi(0);
+  else if (risposto && e.key === 'Enter') { e.preventDefault(); avanti(); }
+});
+</script>
+</body>
+</html>
