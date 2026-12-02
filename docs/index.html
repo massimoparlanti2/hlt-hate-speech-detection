@@ -202,9 +202,18 @@ fetch('frasi.json')
   });
 
 // ---------------- Quiz ----------------
+const N_FRASI = 10;      // frasi per partita: metà hate e metà not hate, estratte a caso ogni volta
+
 function inizia() {
   if (!FRASI.length) return;
-  ordine = mescola(FRASI);
+  const hate = mescola(FRASI.filter(f => f.label === 1));
+  const nonHate = mescola(FRASI.filter(f => f.label === 0));
+  // metà e metà; se un tipo non basta, si completa con l'altro
+  let nh = Math.min(Math.ceil(N_FRASI / 2), hate.length);
+  let nn = Math.min(N_FRASI - nh, nonHate.length);
+  nh = Math.min(N_FRASI - nn, hate.length);
+  const scelte = hate.slice(0, nh).concat(nonHate.slice(0, nn));
+  ordine = mescola(scelte);
   i = 0;
   risposte = [];
   mostra('quiz');
