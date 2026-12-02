@@ -1,0 +1,4 @@
+allenato su,haspeede_test_news,haspeede_test_tweets,hatexplain_test,tweeteval_test
+HX + TE completo,0.600 ± 0.027,0.708 ± 0.021,0.823 ± 0.004,0.458 ± 0.008
+HX + TE ridotto a 8960,0.582 ± 0.043,0.700 ± 0.018,0.798 ± 0.012,0.464 ± 0.028
+solo TweetEval,0.537 ± 0.073,0.670 ± 0.033,0.532 ± 0.007,0.428 ± 0.053

@@ -1,0 +1,17 @@
+train,test,macro_f1,f1_hate,auc,perc_pred_hate
+hatexplain,hatexplain_test,0.798,0.726,0.89,33.264
+hatexplain,tweeteval_test,0.461,0.193,0.561,8.081
+hatexplain,haspeede_test_tweets,0.34,0.006,0.499,0.158
+hatexplain,haspeede_test_news,0.387,0.0,0.474,0.6
+tweeteval,hatexplain_test,0.487,0.307,0.492,34.096
+tweeteval,tweeteval_test,0.404,0.6,0.622,90.606
+tweeteval,haspeede_test_tweets,0.39,0.107,0.56,4.276
+tweeteval,haspeede_test_news,0.406,0.032,0.542,1.0
+haspeede,hatexplain_test,0.442,0.098,0.443,7.484
+haspeede,tweeteval_test,0.437,0.162,0.524,8.956
+haspeede,haspeede_test_tweets,0.701,0.738,0.806,63.341
+haspeede,haspeede_test_news,0.765,0.688,0.822,31.2
+hatexplain+tweeteval,hatexplain_test,0.772,0.695,0.874,35.239
+hatexplain+tweeteval,tweeteval_test,0.54,0.616,0.609,74.377
+hatexplain+tweeteval,haspeede_test_tweets,0.343,0.016,0.47,0.95
+hatexplain+tweeteval,haspeede_test_news,0.387,0.0,0.487,0.8

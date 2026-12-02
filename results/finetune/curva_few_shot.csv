@@ -1,0 +1,11 @@
+esempi italiani,test,da TweetEval,da XLM-R senza fine-tuning
+0,tweets,0.69,
+0,news,0.538,
+50,tweets,0.714,0.337
+50,news,0.477,0.389
+100,tweets,0.701,0.546
+100,news,0.629,0.536
+500,tweets,0.732,0.723
+500,news,0.635,0.52
+tutti,tweets,,0.782
+tutti,news,,0.666

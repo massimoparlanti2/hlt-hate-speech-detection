@@ -1,0 +1,144 @@
+dataset,split,idx,text,label,motivo
+HateXplain,train,244,<user> i hate you,0,etichette in conflitto
+HateXplain,train,824,<user> i hate you,1,etichette in conflitto
+HateXplain,train,1829,<user> i hate you,0,etichette in conflitto
+HateXplain,train,2358,<user> i hate you,0,etichette in conflitto
+HateXplain,train,2464,<user> i hate you,1,etichette in conflitto
+HateXplain,train,2539,<user> <user> <user> so me,0,solo segnaposto
+HateXplain,train,2606,i love the muslim unity amongst islamic nations how come they did not take in even one muslim refugee 🤔,0,duplicato
+HateXplain,train,2917,<user> i hate you,0,etichette in conflitto
+HateXplain,train,3015,<user> i hate you 😂,0,etichette in conflitto
+HateXplain,train,3759,<user> <user> i hate you 😭 😭 😭 😭 💀,0,etichette in conflitto
+HateXplain,train,4314,<user> bitch i hate you,0,duplicato
+HateXplain,train,4590,<user> i hate you,1,etichette in conflitto
+HateXplain,train,5270,karma is a bitch,0,duplicato
+HateXplain,train,5330,<user> i hate you,0,etichette in conflitto
+HateXplain,train,5739,prolly heard i was broke from a broke nigga prolly heard i was a hoe from a hoe,0,duplicato
+HateXplain,train,5853,<user> he dindu nuffin,1,etichette in conflitto
+HateXplain,train,6964,<user> i hate you,0,etichette in conflitto
+HateXplain,train,7211,<user> please help us and help our children the lraqi refugees waiting in turkey standwithiraqirefugees,0,duplicato
+HateXplain,train,7411,jury in the katie stienle trial just let the piece of shit off not guilty of murder vigilante justice needs to make a come back in a big way if there going to let murdering beaners walk the streets,1,duplicato
+HateXplain,train,7495,two gay guys living together and pooling their resources you know have more resources also before everygaycouple started adopting non verbal special needs niglet boys none cared about the quality of schools the only gays i know that adopted a girl other than on modern family adopted a niece,0,duplicato
+HateXplain,train,7516,<user> <user> i hate you 😂,0,etichette in conflitto
+HateXplain,train,7680,<user> i hate you 😂,0,etichette in conflitto
+HateXplain,train,7821,<user> ching chong,0,etichette in conflitto
+HateXplain,train,8123,<user> i hate you 😂 💀 💀 💀 💀 😭 😭 😭,1,etichette in conflitto
+HateXplain,train,9500,<user> i fucking hate you so much,0,duplicato
+HateXplain,train,9753,<user> <user> i hate you 😅,1,etichette in conflitto
+HateXplain,train,9805,<user> i fucking hate you 😂,0,duplicato
+HateXplain,train,10246,<user> i hate you,0,etichette in conflitto
+HateXplain,train,10406,<user> <number> bank islam,0,duplicato
+HateXplain,train,10869,<user> y are u focusing on that when nazis exist,0,duplicato
+HateXplain,train,11412,<user> i hate you,0,etichette in conflitto
+HateXplain,train,11519,<user> i hate you,0,etichette in conflitto
+HateXplain,train,11910,<user> i hate you,0,etichette in conflitto
+HateXplain,train,12585,<user> ching chong,1,etichette in conflitto
+HateXplain,train,12630,<user> it okay to be white,0,duplicato
+HateXplain,train,12683,<user> ok buddy retard,0,duplicato
+HateXplain,train,12925,cause these niggas pussy and i am hard,0,duplicato
+HateXplain,train,12960,<user> this is difference between illegal muslim refugee who are rohingyas and all the muslim please talk with some sense,0,duplicato
+HateXplain,train,13492,<user> i fucking hate you 😂,0,duplicato
+HateXplain,train,13949,niggas acting like bitches,0,duplicato
+HateXplain,train,13958,prolly heard ima hoe from a hoe 👶 🏽,0,duplicato
+HateXplain,train,14018,<user> <user> <user> he dindu nuffin,0,etichette in conflitto
+HateXplain,train,14221,<user> i fucking hate you,0,duplicato
+HateXplain,train,14267,<user> <number> bank islam,0,duplicato
+HateXplain,train,14455,i hate you,0,duplicato
+HateXplain,train,14458,<user> <user> i hate you,0,etichette in conflitto
+HateXplain,train,14696,<user> 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 i hate you,0,etichette in conflitto
+HateXplain,train,15264,greatest hope for mankind is to reach out to muslims who have not yet been enlisted to violence,0,duplicato
+TweetEval,train,189,Sigh...,0,solo segnaposto
+TweetEval,train,556,@user @user @user @user @user,0,solo segnaposto
+TweetEval,train,640,#Immigrants from travel ban-affected countries are highly educated. 46% of them age 25+ with BA or higher compared to 30% of native-born U.S. citizens. Stay tuned for full report next week @user @user @user @user @user @user @user @user,0,duplicato
+TweetEval,train,812,@user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user,1,solo segnaposto
+TweetEval,train,905,Refugees not welcome.,1,duplicato
+TweetEval,train,1267,REFUGEES NOT WELCOME 👊🏻👊🏻👊🏻,1,duplicato
+TweetEval,train,1463,@user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user,0,solo segnaposto
+TweetEval,train,1561,BJP leaders want #Rohingya refugees deported from #India due fear that they have been exploited by #Pakistan terror groups @user @user @user @user @user @user @user @user @user @user,0,duplicato
+TweetEval,train,2019,@user Stupid SKANK......,0,etichette in conflitto
+TweetEval,train,2490,@user hi 😘,0,solo segnaposto
+TweetEval,train,2524,@user Trudeau announces that Isqra Khalid is moral conscience of Canada and   that Moslems must be at the forefront fighting White racists who don't   want to be replaced by immigrants.https://t.co/X8PzfDxs8t,0,etichette in conflitto
+TweetEval,train,3011,@user Fuck you pussy,0,duplicato
+TweetEval,train,3074,👀,0,solo segnaposto
+TweetEval,train,3166,@user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user,0,solo segnaposto
+TweetEval,train,3799,@user Stupid Skank !,1,etichette in conflitto
+TweetEval,train,3891,I try 😘😘😘,0,solo segnaposto
+TweetEval,train,4019,@user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user @user,1,solo segnaposto
+TweetEval,train,4803,Me,0,solo segnaposto
+TweetEval,train,5616,RT @user 😂😂😂,0,solo segnaposto
+TweetEval,train,5685,@user 😭😭😭😭😭,0,solo segnaposto
+TweetEval,train,5691,"Facebook’s new political advertising policy denounced by immigrant, civil rights groups  A wide range of advocates for immigrants and civil rights groups say Facebook’s definition of political advertising has become so broad that they are being prevented…",0,duplicato
+TweetEval,train,5696,@user 😘😘😘,0,solo segnaposto
+TweetEval,train,6338,The woman who #accused nelly of #rape has dropped her case.,0,duplicato
+TweetEval,train,6442,@user @user 😂😂😂😂,0,solo segnaposto
+TweetEval,train,7176,RT @user 😂😂😂,0,solo segnaposto
+TweetEval,train,7236,@user @user Bitch shut the fuck up,1,duplicato
+TweetEval,train,7313,‘They have nothing’: How a $20 tip cost an immigrant her airport job,0,duplicato
+TweetEval,train,7483,Me trying to flirt,0,duplicato
+TweetEval,train,7713,@user @user,0,solo segnaposto
+TweetEval,train,8294,@user 💀💀💀,0,solo segnaposto
+TweetEval,train,8297,Same 😘😘😘😘,0,solo segnaposto
+TweetEval,train,8405,@user Trudeau announces that Isqra Khalid is moral conscience of Canada and  that Moslems must be at the forefront fighting White racists who don't  want to be replaced by immigrants.https://t.co/X8PzfDxs8t,1,etichette in conflitto
+TweetEval,train,8625,@user none,0,solo segnaposto
+HaSpeeDe,dev,256,"Ordine di #Yahweh, ''Dio'' di ebrei, cattolici, cristiani, islamici a tutt'oggi mai revocato:  ''Uccideteli tutti,… URL",0,etichette in conflitto
+HaSpeeDe,dev,455,"Yao,i 3 rom si accusano a vicenda:Delusi dal bottino URL @user NO PROBLEM IN GALERA TUTTI E 3 FINE PENA MAI!!",0,etichette in conflitto
+HaSpeeDe,dev,822,"Milano, polizia arresta ladri rom e sgombera il loro camper: la gente applaude URL",0,duplicato
+HaSpeeDe,dev,906,"#Roma, studentessa cinese morta: condanna con patteggiamento per due rom URL URL",0,duplicato
+HaSpeeDe,dev,952,#Vicenza Continua a far discutere la vicenda dei nomadi con residenza alla #Caritas. Ma per la cancellazione... URL rt…,0,duplicato
+HaSpeeDe,dev,1065,Vladimir Luxuria “circondata e derubata da 20 rom in Stazione Centrale a Milano” – webitalia360... URL,0,duplicato
+HaSpeeDe,dev,1173,"Roma, il Comune mette famiglie di italiani nel campo rom: ""Abbandonati da tutti"" URL",0,duplicato
+HaSpeeDe,dev,1308,"Francia, finito in tre mesi il muro anti migranti di Calais finanziato da Londra - Il Fatto Quotidiano URL",0,duplicato
+HaSpeeDe,dev,1310,"Roma: un turista giapponese viene accerchiato da 5 rom, tre di loro... URL",0,duplicato
+HaSpeeDe,dev,1455,Architettura tessile come risposta alla temporaneità degli alloggi per immigrati URL URL,0,duplicato
+HaSpeeDe,dev,1470,"Roma, Politi: «La Raggi pensa ai rom e ai vegani e dimentica famiglie e periferie» - URL URL",0,duplicato
+HaSpeeDe,dev,1492,"Roma, studentessa cinese morta: fermato un rom del campo nomadi URL",0,duplicato
+HaSpeeDe,dev,1521,"Roma, studentessa cinese morta: i rom non andranno in carcere URL URL",0,duplicato
+HaSpeeDe,dev,1523,"Roma, rapina al campo rom La Barbuta: tre arresti. L'ombra del racket URL",0,duplicato
+HaSpeeDe,dev,1556,"Ritrova il camper in un campo rom, ma le autorità lo danno ai nomadi «perché senza casa»: è l’Italia “sinistra” URL",0,etichette in conflitto
+HaSpeeDe,dev,1671,"Roma, le nomadi fanno spese pazze ma la cassiera è complice del raggiro URL URL",0,duplicato
+HaSpeeDe,dev,1728,"Roma, M5s boccia la proposta di delibera per chiudere i campi rom. La rabbia di Giorgia Meloni URL",0,duplicato
+HaSpeeDe,dev,1808,Rapinarono un'anziana handicappata: catturate due nomadi - Secolo d'Italia URL,0,duplicato
+HaSpeeDe,dev,1929,"Mafia Capitale, mazzette per la bonifica dei campi rom: chiesti 17 rinvii a giudizio URL @user @user",0,duplicato
+HaSpeeDe,dev,1930,"Due arresti tra i rom, risolto il ""mistero"" della ragazza cinese URL",0,duplicato
+HaSpeeDe,dev,1934,"Qui Radio Londra: Roma, cinese morta, ore contate per chi l'ha scippata: «Vengono dal campo rom» - Il Messaggero URL",0,duplicato
+HaSpeeDe,dev,1939,Pastore sardo in manette a Roma: ha bastonato due bimbi rom URL URL,0,duplicato
+HaSpeeDe,dev,2059,Bici rubate ai ciclisti della Milano-Saremo: trovate in un campo nomadi URL URL,0,duplicato
+HaSpeeDe,dev,2147,"Roma, gli spezzano il dito per rubargli fede: caccia a due rom URL URL",0,duplicato
+HaSpeeDe,dev,2157,"Mafia Capitale, appalti per i campi rom: chiesto processo per 17 persone URL @user",0,duplicato
+HaSpeeDe,dev,2165,"Bilancio Ue, scontro Renzi - Orban «L’Italia non è salvadanaio dell’Ue Sui migranti stessi oneri e onori» URL",0,duplicato
+HaSpeeDe,dev,2186,"Roma, rapina con spray in appartamento: arrestata nomade, caccia all'amica  URL",0,duplicato
+HaSpeeDe,dev,2305,"Roma, quei podisti ""perseguitati"" dai rom. URL",0,duplicato
+HaSpeeDe,dev,2322,Le #rom chiuse in gabbia dai dipendenti della #Lidl diventa #virale.Si accende la polemica!! URL URL,0,duplicato
+HaSpeeDe,dev,2352,"Roma, il refuso nella mail inviata ai Municipi per ""la regolamentazione delle popolazioni rom, sinti e Carminati"" URL",0,duplicato
+HaSpeeDe,dev,2497,"Roma, quei podisti perseguitati dai rom URL URL",0,duplicato
+HaSpeeDe,dev,2518,"Stazione e centro ancora sotto controllo: 13 nomadi fermate, 7 erano minorenni URL",0,duplicato
+HaSpeeDe,dev,2638,"Roma, “tangenti per appalti sui campi rom”: chiesto il processo per 17 persone  URL via @user",0,duplicato
+HaSpeeDe,dev,2693,"Roma, scoppia una gigantesca rissa al campo rom: arrestate 5 persone URL",0,duplicato
+HaSpeeDe,dev,2872,"Ordine di #Yahweh, ''Dio'' di ebrei, cattolici, cristiani, islamici, a tutt'oggi mai revocato:  ''Uccideteli tutti,… URL",1,etichette in conflitto
+HaSpeeDe,dev,2992,"Non tutti i musulmani sono terroristi, ma tutti i terroristi sono musulmani",1,duplicato
+HaSpeeDe,dev,3340,"Ritrova il camper in un campo rom, ma le autorità lo danno ai nomadi «perché senza casa»: è l’Italia “sinistra” URL",1,etichette in conflitto
+HaSpeeDe,dev,3388,"@user  Perugia: immigrati spaccano statua della Madonna, la prendono a calci e ci pisciano sopra URL",1,duplicato
+HaSpeeDe,dev,3589,"Se anche tu chiedi la chiusura di tutti i campi rom, firma e condividi questa petizione! - Firm... URL via @user",1,duplicato
+HaSpeeDe,dev,3850,I rom “padroni” delle nostre città. Alla Stazione: «Tu chiami i carabinieri? Io vengo a casa tua…» URL,1,duplicato
+HaSpeeDe,dev,3937,"Napoli, branco di rom investe con l'auto tre carabinieri e fugge | Ripuliamo l'Italia URL",1,duplicato
+HaSpeeDe,dev,3956,"Yao,i 3 rom si accusano a vicenda:Delusi dal bottino URL @user NO PROBLEM IN GALERA TUTTI E 3 FINE PENA MAI!!",1,etichette in conflitto
+HaSpeeDe,dev,4500,Al bel presidio organizzato dal Municipio 7 a #Milano per protestare contro la presenza aggressiva dei #Rom davanti all’ospedale San Carlo e contro l’immobilismo della sinistra di fronte ai problemi di #degrado e #delinquenza. L’unica soluzione è mandare a casa #Sala e il #Pd URL,1,etichette in conflitto
+HaSpeeDe,dev,4531,#ERROR!,1,duplicato
+HaSpeeDe,dev,4549,@user Ma tutti questi sindaci a favore dei migranti ?? Orlando  De Magistris  Sala  E altri di cui non ricordo .. Cosa hanno in testa??? Che Dio li strafulmini...,1,etichette in conflitto
+HaSpeeDe,dev,4806,"@user La vera faccia del @user ?   Altro che Salvini,dove sono ora coloro che protestavano per i migranti del Diciotti? @user @user @user @user @user  @user  URL",0,duplicato
+HaSpeeDe,dev,4851,"La Francia controlla, deruba e impoverisce 14 Stati africani URL",0,duplicato
+HaSpeeDe,dev,4870,Cosa prevede il decreto Salvini su immigrazione e sicurezza URL,0,duplicato
+HaSpeeDe,dev,5053,Questi episodi confermano una sola cosa.che questi pseudonimi ipotetici migranti vengono per delinquere. Chi fugge dalle guerre mostra riconoscenza per chi gli ospita. Cacciare subito I responsab.  Banda di immigrati assalta la festa della Lega ad Ascoli URL,1,duplicato
+HaSpeeDe,dev,5218,"IL WELFARE COSTRUITO PER GLI IMMIGRATI E' INDECENTE Case popolari, sussidi, asili nido, bonus bebè: i sostegni al reddito sono indirizzati agli stranieri e non agli italiani in difficoltà. Questo SISTEMA VA RIBALTATO! La mia segnalazione a @user URL",1,etichette in conflitto
+HaSpeeDe,dev,5385,Al bel presidio organizzato dal Municipio 7 a #Milano per protestare contro la presenza aggressiva dei #Rom davanti all’ospedale San Carlo e contro l’immobilismo della sinistra di fronte ai problemi di #degrado e #delinquenza. L’unica soluzione è mandare a casa #Sala e il #Pd URL,0,etichette in conflitto
+HaSpeeDe,dev,5525,@user Ma tutti questi sindaci a favore dei migranti ?? Orlando  De Magistris  Sala  E altri di cui non ricordo .. Cosa hanno in testa??? Che Dio li strafulmini...,0,etichette in conflitto
+HaSpeeDe,dev,5651,"L'appello della regina danese: ""I migranti accettino i valori dell'occidente"" URL",0,duplicato
+HaSpeeDe,dev,5703,"Leggendo questa notizia, mi vengono in mente la Fornero e Monti! Hanno varato una Legge per mandare in pensione gli ITALIANI a due passi dalla miglior vita, per dare i NOSTRI soldi agli IMMIGRATI? Ma chi li appoggia ancora, non si VERGOGNA? URL",1,etichette in conflitto
+HaSpeeDe,dev,5902,#ERROR!,1,duplicato
+HaSpeeDe,dev,6204,"IL WELFARE COSTRUITO PER GLI IMMIGRATI E' INDECENTE Case popolari, sussidi, asili nido, bonus bebè: i sostegni al reddito sono indirizzati agli stranieri e non agli italiani in difficoltà. Questo SISTEMA VA RIBALTATO! La mia segnalazione a @user URL",0,etichette in conflitto
+HaSpeeDe,dev,6313,"SENTITE QUEST'UOMO, Queste merde in questa maniera da anni invitano gli Africani a venire qui ed è sempre a titolo di invito che i giudici assolvono in maniera assurda ed illegale i migranti che delinquono. ALTRO CHE SCAPPARE DALLA GUERRA SONO ESPLICITAMENTE INVITATI. URL",1,duplicato
+HaSpeeDe,dev,6544,No alle piste ciclabili perché ci vanno i migranti. No al wi fi in piazza perché crea assembramenti. No ai negozi etnici aperti la sera. No alle panchine. No alla vita notturna. È una classe dirigente di vecchi che sogna di amministrare un paese di morti.URL,0,duplicato
+HaSpeeDe,dev,6551,"🇮🇹 ITALIA 🇮🇹Ora vi spiego quanto siamo #coglioni NOI Tolto il crocefisso in aula, abolizione festa di Natale nelle scuole e cibo islamico nelle mense.ISLAM Brescia, per la nascita di Maometto corteo, sfilate, urla canti e grida.A CASA NOSTRA, porca troia.#coglioni",0,duplicato
+HaSpeeDe,dev,6599,"Leggendo questa notizia, mi vengono in mente la Fornero e Monti! Hanno varato una Legge per mandare in pensione gli ITALIANI a due passi dalla miglior vita, per dare i NOSTRI soldi agli IMMIGRATI? Ma chi li appoggia ancora, non si VERGOGNA? URL",0,etichette in conflitto
+HaSpeeDe,dev,6778,"L'Italia non me l'hanno rubata i migranti o gli islamici ""invasori"". Me l'ha rubata la cultura clientelare, mafiosa, fascista, peppista e fintosinistra che mi ha costretto a portare due lauree all'estero per lavorare grazie alle mie competenze e non grazie alle mie conoscenze. URL",0,duplicato
+HaSpeeDe,dev,6793,"Dopo Mimmo Lucano, la #sinistra va in soccorso pure della nave buonista Ong #Aquarius che smaltiva i #rifiuti infetti dei #migranti. #22novembre  URL",0,duplicato

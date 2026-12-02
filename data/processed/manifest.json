@@ -1,0 +1,59 @@
+{
+  "creato_il": "2026-11-06",
+  "datasets_version": "3.6.0",
+  "decisioni": {
+    "SEED": 42,
+    "INPUT_COL": "text_norm",
+    "DROP_EMPTY_TRAIN": true,
+    "DEDUP_TRAIN": true,
+    "HS_VAL_FRAC": 0.15,
+    "protocollo": "A (HateXplain: hate=1, normal+offensive=0); label_B = hate+offensive"
+  },
+  "file": {
+    "hatexplain_train.parquet": {
+      "righe": 15335,
+      "perc_hate": 30.91
+    },
+    "tweeteval_train.parquet": {
+      "righe": 8960,
+      "perc_hate": 42.14
+    },
+    "hatexplain_validation.parquet": {
+      "righe": 1922,
+      "perc_hate": 30.85
+    },
+    "tweeteval_validation.parquet": {
+      "righe": 999,
+      "perc_hate": 42.74
+    },
+    "hatexplain_test.parquet": {
+      "righe": 1924,
+      "perc_hate": 30.87
+    },
+    "tweeteval_test.parquet": {
+      "righe": 2970,
+      "perc_hate": 42.15
+    },
+    "haspeede_train.parquet": {
+      "righe": 5809,
+      "perc_hate": 40.61
+    },
+    "haspeede_validation.parquet": {
+      "righe": 968,
+      "perc_hate": 40.39
+    },
+    "haspeede_test_tweets.parquet": {
+      "righe": 1263,
+      "perc_hate": 49.25
+    },
+    "haspeede_test_news.parquet": {
+      "righe": 500,
+      "perc_hate": 36.2
+    }
+  },
+  "righe_escluse": {
+    "duplicato": 80,
+    "etichette in conflitto": 43,
+    "solo segnaposto": 20
+  }
+}

@@ -1,0 +1,19 @@
+# Checkpoint dei modelli e cartelle temporanee di Colab (troppo grandi per GitHub)
+tmp/
+modelli/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+
+# File generati automaticamente da Jupyter, Python e dal sistema operativo
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenziali (non dovrebbero esserci, ma per sicurezza)
+.env
+*.key

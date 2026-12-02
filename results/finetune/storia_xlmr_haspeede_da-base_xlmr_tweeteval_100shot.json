@@ -1,0 +1,35 @@
+{
+ "run": "xlmr_haspeede_da-base_xlmr_tweeteval_100shot",
+ "modello": "xlmr",
+ "train": [
+  "haspeede"
+ ],
+ "seed": 42,
+ "protocollo": "A",
+ "n_shot": 100,
+ "init_da": "/content/modelli/base_xlmr_tweeteval",
+ "minuti": 0.5,
+ "best_checkpoint": null,
+ "best_val_macro_f1": null,
+ "epochs": 10,
+ "lr": 2e-05,
+ "bs": 16,
+ "log_history": [
+  {
+   "loss": 0.21290014266967774,
+   "grad_norm": 0.25705039501190186,
+   "learning_rate": 6.666666666666667e-06,
+   "epoch": 7.142857142857143,
+   "step": 50
+  },
+  {
+   "train_runtime": 8.5998,
+   "train_samples_per_second": 116.282,
+   "train_steps_per_second": 8.14,
+   "total_flos": 45201657088800.0,
+   "train_loss": 0.15316061973571776,
+   "epoch": 10.0,
+   "step": 70
+  }
+ ]
+}

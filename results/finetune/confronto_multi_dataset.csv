@@ -1,0 +1,4 @@
+allenato su,haspeede_test_news,haspeede_test_tweets,hatexplain_test,tweeteval_test
+hatexplain,0.391 ± 0.003,0.346 ± 0.003,0.822 ± 0.005,0.414 ± 0.010
+hatexplain+tweeteval,0.600 ± 0.027,0.708 ± 0.021,0.823 ± 0.004,0.458 ± 0.008
+tweeteval,0.537 ± 0.073,0.670 ± 0.033,0.532 ± 0.007,0.428 ± 0.053

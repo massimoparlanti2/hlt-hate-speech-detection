@@ -1,0 +1,70 @@
+{
+ "run": "xlmr_haspeede_da-base_xlmr_tweeteval_500shot",
+ "modello": "xlmr",
+ "train": [
+  "haspeede"
+ ],
+ "seed": 42,
+ "protocollo": "A",
+ "n_shot": 500,
+ "init_da": "/content/modelli/base_xlmr_tweeteval",
+ "minuti": 1.0,
+ "best_checkpoint": null,
+ "best_val_macro_f1": null,
+ "epochs": 10,
+ "lr": 2e-05,
+ "bs": 16,
+ "log_history": [
+  {
+   "loss": 0.49365242004394533,
+   "grad_norm": 10.461658477783203,
+   "learning_rate": 1.8819444444444447e-05,
+   "epoch": 1.5625,
+   "step": 50
+  },
+  {
+   "loss": 0.29286449432373046,
+   "grad_norm": 4.954326629638672,
+   "learning_rate": 1.5347222222222226e-05,
+   "epoch": 3.125,
+   "step": 100
+  },
+  {
+   "loss": 0.13227053642272948,
+   "grad_norm": Infinity,
+   "learning_rate": 1.1875e-05,
+   "epoch": 4.6875,
+   "step": 150
+  },
+  {
+   "loss": 0.03811787366867066,
+   "grad_norm": 0.4175081253051758,
+   "learning_rate": 8.402777777777779e-06,
+   "epoch": 6.25,
+   "step": 200
+  },
+  {
+   "loss": 0.030626645088195802,
+   "grad_norm": 3.1834211349487305,
+   "learning_rate": 4.930555555555556e-06,
+   "epoch": 7.8125,
+   "step": 250
+  },
+  {
+   "loss": 0.0010616708546876906,
+   "grad_norm": 0.21157236397266388,
+   "learning_rate": 1.4583333333333335e-06,
+   "epoch": 9.375,
+   "step": 300
+  },
+  {
+   "train_runtime": 39.3811,
+   "train_samples_per_second": 126.964,
+   "train_steps_per_second": 8.126,
+   "total_flos": 211107566379120.0,
+   "train_loss": 0.15459362855181097,
+   "epoch": 10.0,
+   "step": 320
+  }
+ ]
+}

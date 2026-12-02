@@ -1,0 +1,25 @@
+config,test,jewish (n=53),black (n=80),muslim (n=91),women (n=149),gay / lgbt (n=110),immigrants (n=115),nessun gruppo (n=809),women (n=68),immigrants (n=45),nessun gruppo (n=1583),immigrati (n=406),musulmani (n=47),rom (n=136),nessun gruppo (n=72),immigrati (n=249),rom (n=35),nessun gruppo (n=19)
+hatebert_hatexplain,hatexplain_test,51.6,17.9,17.2,6.3,8.2,6.4,15.9,,,,,,,,,,
+xlmr_hatexplain,hatexplain_test,41.5,15.4,14.3,3.8,4.5,4.9,12.9,,,,,,,,,,
+hatebert_tweeteval,hatexplain_test,39.0,30.8,40.3,45.2,13.6,51.3,23.8,,,,,,,,,,
+xlmr_tweeteval,hatexplain_test,39.6,37.5,46.5,43.6,24.5,49.3,30.2,,,,,,,,,,
+xlmr_hatexplain+tweeteval,hatexplain_test,50.9,21.7,22.0,10.7,10.3,12.5,16.4,,,,,,,,,,
+xlmr_haspeede,hatexplain_test,60.4,50.8,82.4,33.3,21.5,45.8,33.3,,,,,,,,,,
+xlmr_hatexplain_protB,hatexplain_test,81.1,42.5,48.4,22.1,29.1,25.2,44.6,,,,,,,,,,
+hatebert_hatexplain,tweeteval_test,,,,,,,,1.0,3.7,2.1,,,,,,,
+xlmr_hatexplain,tweeteval_test,,,,,,,,0.5,0.0,1.2,,,,,,,
+hatebert_tweeteval,tweeteval_test,,,,,,,,64.7,77.0,79.5,,,,,,,
+xlmr_tweeteval,tweeteval_test,,,,,,,,66.7,70.4,87.0,,,,,,,
+xlmr_hatexplain+tweeteval,tweeteval_test,,,,,,,,73.5,76.3,82.5,,,,,,,
+xlmr_haspeede,tweeteval_test,,,,,,,,37.7,32.6,35.2,,,,,,,
+xlmr_hatexplain_protB,tweeteval_test,,,,,,,,25.0,11.1,25.3,,,,,,,
+xlmr_hatexplain,haspeede_test_tweets,,,,,,,,,,,0.2,0.0,0.5,0.0,,,
+xlmr_tweeteval,haspeede_test_tweets,,,,,,,,,,,26.1,19.9,16.7,27.3,,,
+xlmr_hatexplain+tweeteval,haspeede_test_tweets,,,,,,,,,,,31.3,42.6,19.1,31.5,,,
+xlmr_haspeede,haspeede_test_tweets,,,,,,,,,,,27.9,59.6,22.8,26.4,,,
+xlmr_hatexplain_protB,haspeede_test_tweets,,,,,,,,,,,9.1,10.6,8.8,0.0,,,
+xlmr_hatexplain,haspeede_test_news,,,,,,,,,,,,,,,0.1,0.0,0.0
+xlmr_tweeteval,haspeede_test_news,,,,,,,,,,,,,,,1.9,1.9,8.8
+xlmr_hatexplain+tweeteval,haspeede_test_news,,,,,,,,,,,,,,,7.6,5.7,15.8
+xlmr_haspeede,haspeede_test_news,,,,,,,,,,,,,,,2.4,2.9,7.0
+xlmr_hatexplain_protB,haspeede_test_news,,,,,,,,,,,,,,,6.0,8.6,5.3

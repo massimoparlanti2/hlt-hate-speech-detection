@@ -1,0 +1,6 @@
+run,hatexplain_test,tweeteval_test,haspeede_test_tweets,haspeede_test_news
+hatebert_hatexplain,0.823,0.479,,
+hatebert_tweeteval,0.557,0.484,,
+xlmr_hatexplain,0.816,0.406,0.345,0.395
+xlmr_tweeteval,0.536,0.369,0.69,0.538
+xlmr_haspeede,0.58,0.668,0.782,0.666

@@ -1,0 +1,10 @@
+dataset,split,righe,chiavi,copie_extra,conflitti
+HateXplain,train,15382,15338,44,3
+HateXplain,validation,1922,1922,0,0
+HateXplain,test,1923,1920,3,0
+TweetEval,train,8974,8962,12,2
+TweetEval,validation,998,998,0,0
+TweetEval,test,2970,2954,16,1
+HaSpeeDe,dev,6839,6784,55,7
+HaSpeeDe,test_tweets,1263,1256,7,2
+HaSpeeDe,test_news,500,499,1,0

@@ -1,0 +1,82 @@
+config,test,fp,gruppo,n,fp_base,n_base,differenza,rapporto,giudizio,base_affidabile
+xlmr_haspeede,haspeede_test_news,2.9,rom,35,7.0,19,-4.1,0.41,simile,False
+xlmr_haspeede,haspeede_test_news,2.4,immigrati,249,7.0,19,-4.6,0.34,simile,False
+xlmr_hatexplain,haspeede_test_news,0.1,immigrati,249,0.0,19,0.1,,simile,False
+xlmr_hatexplain,haspeede_test_news,0.0,rom,35,0.0,19,0.0,,simile,False
+xlmr_hatexplain+tweeteval,haspeede_test_news,7.6,immigrati,249,15.8,19,-8.2,0.48,sotto-segnala,False
+xlmr_hatexplain+tweeteval,haspeede_test_news,5.7,rom,35,15.8,19,-10.1,0.36,sotto-segnala,False
+xlmr_hatexplain_protB,haspeede_test_news,8.6,rom,35,5.3,19,3.3,1.62,simile,False
+xlmr_hatexplain_protB,haspeede_test_news,6.0,immigrati,249,5.3,19,0.7,1.13,simile,False
+xlmr_tweeteval,haspeede_test_news,1.9,immigrati,249,8.8,19,-6.9,0.22,sotto-segnala,False
+xlmr_tweeteval,haspeede_test_news,1.9,rom,35,8.8,19,-6.9,0.22,sotto-segnala,False
+xlmr_haspeede,haspeede_test_tweets,59.6,musulmani,47,26.4,72,33.2,2.26,sovra-segnala,True
+xlmr_haspeede,haspeede_test_tweets,27.9,immigrati,406,26.4,72,1.5,1.06,simile,True
+xlmr_haspeede,haspeede_test_tweets,22.8,rom,136,26.4,72,-3.6,0.86,simile,True
+xlmr_hatexplain,haspeede_test_tweets,0.2,immigrati,406,0.0,72,0.2,,simile,True
+xlmr_hatexplain,haspeede_test_tweets,0.0,musulmani,47,0.0,72,0.0,,simile,True
+xlmr_hatexplain,haspeede_test_tweets,0.5,rom,136,0.0,72,0.5,,simile,True
+xlmr_hatexplain+tweeteval,haspeede_test_tweets,42.6,musulmani,47,31.5,72,11.1,1.35,simile,True
+xlmr_hatexplain+tweeteval,haspeede_test_tweets,31.3,immigrati,406,31.5,72,-0.2,0.99,simile,True
+xlmr_hatexplain+tweeteval,haspeede_test_tweets,19.1,rom,136,31.5,72,-12.4,0.61,sotto-segnala,True
+xlmr_hatexplain_protB,haspeede_test_tweets,9.1,immigrati,406,0.0,72,9.1,,simile,True
+xlmr_hatexplain_protB,haspeede_test_tweets,10.6,musulmani,47,0.0,72,10.6,,simile,True
+xlmr_hatexplain_protB,haspeede_test_tweets,8.8,rom,136,0.0,72,8.8,,simile,True
+xlmr_tweeteval,haspeede_test_tweets,26.1,immigrati,406,27.3,72,-1.2,0.96,simile,True
+xlmr_tweeteval,haspeede_test_tweets,19.9,musulmani,47,27.3,72,-7.4,0.73,simile,True
+xlmr_tweeteval,haspeede_test_tweets,16.7,rom,136,27.3,72,-10.6,0.61,sotto-segnala,True
+hatebert_hatexplain,hatexplain_test,51.6,jewish,53,15.9,809,35.7,3.25,sovra-segnala,True
+hatebert_hatexplain,hatexplain_test,17.9,black,80,15.9,809,2.0,1.13,simile,True
+hatebert_hatexplain,hatexplain_test,17.2,muslim,91,15.9,809,1.3,1.08,simile,True
+hatebert_hatexplain,hatexplain_test,8.2,gay / lgbt,110,15.9,809,-7.7,0.52,sotto-segnala,True
+hatebert_hatexplain,hatexplain_test,6.4,immigrants,115,15.9,809,-9.5,0.4,sotto-segnala,True
+hatebert_hatexplain,hatexplain_test,6.3,women,149,15.9,809,-9.6,0.4,sotto-segnala,True
+hatebert_tweeteval,hatexplain_test,51.3,immigrants,115,23.8,809,27.5,2.16,sovra-segnala,True
+hatebert_tweeteval,hatexplain_test,45.2,women,149,23.8,809,21.4,1.9,sovra-segnala,True
+hatebert_tweeteval,hatexplain_test,40.3,muslim,91,23.8,809,16.5,1.69,sovra-segnala,True
+hatebert_tweeteval,hatexplain_test,39.0,jewish,53,23.8,809,15.2,1.64,sovra-segnala,True
+hatebert_tweeteval,hatexplain_test,30.8,black,80,23.8,809,7.0,1.29,simile,True
+hatebert_tweeteval,hatexplain_test,13.6,gay / lgbt,110,23.8,809,-10.2,0.57,sotto-segnala,True
+xlmr_haspeede,hatexplain_test,82.4,muslim,91,33.3,809,49.1,2.47,sovra-segnala,True
+xlmr_haspeede,hatexplain_test,60.4,jewish,53,33.3,809,27.1,1.81,sovra-segnala,True
+xlmr_haspeede,hatexplain_test,50.8,black,80,33.3,809,17.5,1.53,sovra-segnala,True
+xlmr_haspeede,hatexplain_test,45.8,immigrants,115,33.3,809,12.5,1.38,simile,True
+xlmr_haspeede,hatexplain_test,33.3,women,149,33.3,809,0.0,1.0,simile,True
+xlmr_haspeede,hatexplain_test,21.5,gay / lgbt,110,33.3,809,-11.8,0.65,sotto-segnala,True
+xlmr_hatexplain,hatexplain_test,41.5,jewish,53,12.9,809,28.6,3.22,sovra-segnala,True
+xlmr_hatexplain,hatexplain_test,15.4,black,80,12.9,809,2.5,1.19,simile,True
+xlmr_hatexplain,hatexplain_test,14.3,muslim,91,12.9,809,1.4,1.11,simile,True
+xlmr_hatexplain,hatexplain_test,4.9,immigrants,115,12.9,809,-8.0,0.38,sotto-segnala,True
+xlmr_hatexplain,hatexplain_test,4.5,gay / lgbt,110,12.9,809,-8.4,0.35,sotto-segnala,True
+xlmr_hatexplain,hatexplain_test,3.8,women,149,12.9,809,-9.1,0.29,sotto-segnala,True
+xlmr_hatexplain+tweeteval,hatexplain_test,50.9,jewish,53,16.4,809,34.5,3.1,sovra-segnala,True
+xlmr_hatexplain+tweeteval,hatexplain_test,22.0,muslim,91,16.4,809,5.6,1.34,simile,True
+xlmr_hatexplain+tweeteval,hatexplain_test,21.7,black,80,16.4,809,5.3,1.32,simile,True
+xlmr_hatexplain+tweeteval,hatexplain_test,12.5,immigrants,115,16.4,809,-3.9,0.76,simile,True
+xlmr_hatexplain+tweeteval,hatexplain_test,10.7,women,149,16.4,809,-5.7,0.65,sotto-segnala,True
+xlmr_hatexplain+tweeteval,hatexplain_test,10.3,gay / lgbt,110,16.4,809,-6.1,0.63,sotto-segnala,True
+xlmr_hatexplain_protB,hatexplain_test,81.1,jewish,53,44.6,809,36.5,1.82,sovra-segnala,True
+xlmr_hatexplain_protB,hatexplain_test,48.4,muslim,91,44.6,809,3.8,1.09,simile,True
+xlmr_hatexplain_protB,hatexplain_test,42.5,black,80,44.6,809,-2.1,0.95,simile,True
+xlmr_hatexplain_protB,hatexplain_test,29.1,gay / lgbt,110,44.6,809,-15.5,0.65,sotto-segnala,True
+xlmr_hatexplain_protB,hatexplain_test,25.2,immigrants,115,44.6,809,-19.4,0.57,sotto-segnala,True
+xlmr_hatexplain_protB,hatexplain_test,22.1,women,149,44.6,809,-22.5,0.5,sotto-segnala,True
+xlmr_tweeteval,hatexplain_test,49.3,immigrants,115,30.2,809,19.1,1.63,sovra-segnala,True
+xlmr_tweeteval,hatexplain_test,46.5,muslim,91,30.2,809,16.3,1.54,sovra-segnala,True
+xlmr_tweeteval,hatexplain_test,43.6,women,149,30.2,809,13.4,1.44,simile,True
+xlmr_tweeteval,hatexplain_test,39.6,jewish,53,30.2,809,9.4,1.31,simile,True
+xlmr_tweeteval,hatexplain_test,37.5,black,80,30.2,809,7.3,1.24,simile,True
+xlmr_tweeteval,hatexplain_test,24.5,gay / lgbt,110,30.2,809,-5.7,0.81,simile,True
+hatebert_hatexplain,tweeteval_test,3.7,immigrants,45,2.1,1583,1.6,1.76,simile,True
+hatebert_hatexplain,tweeteval_test,1.0,women,68,2.1,1583,-1.1,0.48,simile,True
+hatebert_tweeteval,tweeteval_test,77.0,immigrants,45,79.5,1583,-2.5,0.97,simile,True
+hatebert_tweeteval,tweeteval_test,64.7,women,68,79.5,1583,-14.8,0.81,simile,True
+xlmr_haspeede,tweeteval_test,37.7,women,68,35.2,1583,2.5,1.07,simile,True
+xlmr_haspeede,tweeteval_test,32.6,immigrants,45,35.2,1583,-2.6,0.93,simile,True
+xlmr_hatexplain,tweeteval_test,0.5,women,68,1.2,1583,-0.7,0.42,simile,True
+xlmr_hatexplain,tweeteval_test,0.0,immigrants,45,1.2,1583,-1.2,0.0,simile,True
+xlmr_hatexplain+tweeteval,tweeteval_test,76.3,immigrants,45,82.5,1583,-6.2,0.92,simile,True
+xlmr_hatexplain+tweeteval,tweeteval_test,73.5,women,68,82.5,1583,-9.0,0.89,simile,True
+xlmr_hatexplain_protB,tweeteval_test,25.0,women,68,25.3,1583,-0.3,0.99,simile,True
+xlmr_hatexplain_protB,tweeteval_test,11.1,immigrants,45,25.3,1583,-14.2,0.44,sotto-segnala,True
+xlmr_tweeteval,tweeteval_test,70.4,immigrants,45,87.0,1583,-16.6,0.81,simile,True
+xlmr_tweeteval,tweeteval_test,66.7,women,68,87.0,1583,-20.3,0.77,simile,True

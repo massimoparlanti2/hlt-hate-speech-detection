@@ -1,0 +1,4 @@
+config,non-hate + insulto,non-hate senza insulto,hate + insulto,hate senza insulto
+hatebert_tweeteval,81.4,21.9,99.3,77.2
+xlmr_tweeteval,78.4,23.9,96.7,77.8
+xlmr_hatexplain+tweeteval,79.4,27.9,96.0,81.7

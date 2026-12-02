@@ -1,0 +1,28 @@
+{
+ "run": "xlmr_haspeede_50shot",
+ "modello": "xlmr",
+ "train": [
+  "haspeede"
+ ],
+ "seed": 42,
+ "protocollo": "A",
+ "n_shot": 50,
+ "init_da": null,
+ "minuti": 0.5,
+ "best_checkpoint": null,
+ "best_val_macro_f1": null,
+ "epochs": 10,
+ "lr": 2e-05,
+ "bs": 16,
+ "log_history": [
+  {
+   "train_runtime": 4.5956,
+   "train_samples_per_second": 108.801,
+   "train_steps_per_second": 8.704,
+   "total_flos": 19667551388160.0,
+   "train_loss": 0.6776867866516113,
+   "epoch": 10.0,
+   "step": 40
+  }
+ ]
+}

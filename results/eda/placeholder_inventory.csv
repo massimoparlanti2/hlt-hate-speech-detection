@@ -1,0 +1,10 @@
+dataset,split,tag <...> (HateXplain),@user,@handle reale,URL (HaSpeeDe),link http(s)://,pseudonimi <PERSON_n> ecc.
+HateXplain,train,8396,0,0,0,0,0
+HateXplain,validation,1059,0,0,0,0,0
+HateXplain,test,1029,0,0,0,0,0
+TweetEval,train,0,6014,122,0,132,0
+TweetEval,validation,0,889,23,0,13,0
+TweetEval,test,0,3041,106,0,0,0
+HaSpeeDe,dev,0,4713,14,3541,0,181
+HaSpeeDe,test_tweets,0,942,8,571,0,57
+HaSpeeDe,test_news,0,0,0,0,0,12

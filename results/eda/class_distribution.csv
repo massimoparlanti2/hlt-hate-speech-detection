@@ -1,0 +1,10 @@
+dataset,split,n,n_hate,perc_hate
+HateXplain,train,15383,4748,30.9
+HateXplain,validation,1922,593,30.9
+HateXplain,test,1924,594,30.9
+TweetEval,train,8993,3783,42.1
+TweetEval,validation,999,427,42.7
+TweetEval,test,2970,1252,42.2
+HaSpeeDe,dev,6839,2766,40.4
+HaSpeeDe,test_tweets,1263,622,49.2
+HaSpeeDe,test_news,500,181,36.2
