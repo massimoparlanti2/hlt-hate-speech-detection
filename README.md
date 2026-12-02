@@ -40,14 +40,4 @@ All datasets are downloaded from the Hugging Face Hub inside the notebooks:
 
 HateXplain labels are binarized in two ways: **protocol A** (hatespeech = 1, offensive and normal = 0), used as the main setting, and **protocol B** (hatespeech and offensive = 1), used as a sensitivity analysis.
 
-## How to run
 
-The notebooks were run on **Google Colab** (notebooks 04 and 04b need a GPU; we used a T4).
-
-1. Copy this repository to your Google Drive as `MyDrive/HLT_progetto` (the notebooks read and write files under `/content/drive/MyDrive/HLT_progetto`).
-2. Open the notebooks in Colab in order (01 → 05) and run all cells. Notebook 01 also writes `src/hlt_utils.py`, which the following notebooks import.
-3. Finished runs are detected and skipped, so a notebook can be re-run after a Colab disconnection without repeating finished work.
-
-Main libraries: `transformers`, `datasets` (< 4 for notebooks 01 and 02, because HateXplain is loaded with a loading script), `scikit-learn`, `pandas`, `torch`, `matplotlib`.
-
-Model checkpoints are not included in the repository (each is over 1 GB); all predictions needed to reproduce the analysis are in `results/finetune/`.
