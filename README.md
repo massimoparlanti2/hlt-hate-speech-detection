@@ -4,7 +4,7 @@ Project for the **Human Language Technologies** course (University of Pisa, 2026
 
 We fine-tune pretrained encoders (HateBERT and XLM-RoBERTa) for binary hate speech detection and study how well they transfer **across datasets** (HateXplain ↔ TweetEval) and **across languages** (English → Italian, HaSpeeDe 2), with attention to class imbalance, threshold calibration and identity-term bias.
 
-**Authors:** Massimo XX, Laura Corti
+**Authors:** Massimo Parlanti, Laura Corti
 
 ## Repository structure
 
